@@ -1,9 +1,9 @@
 export const metadata = {
-  title: 'Cadence Conseil — Stratégie média, supply CTV & opérations',
-  description: 'Nicolas Pluvert, consultant indépendant. Stratégie média, supply CTV, process et automatisation IA pour agences, ad tech et annonceurs. Bordeaux et Paris.',
+  title: 'Cadence Conseil | Opérations média, CTV & IA',
+  description: 'Nicolas Pluvert, consultant indépendant. IA appliquée aux opérations média, supply CTV et partenariats ad tech pour agences, régies et ad tech. Bordeaux et Paris.',
   openGraph: {
-    title: 'Cadence Conseil — Nicolas Pluvert',
-    description: 'Stratégie média, supply CTV, process et automatisation IA. 10 ans en agence digitale, consultant indépendant entre Bordeaux et Paris.',
+    title: 'Cadence Conseil | Nicolas Pluvert',
+    description: 'IA appliquée aux opérations média, supply CTV et partenariats. 10 ans en agence digitale, consultant indépendant entre Bordeaux et Paris.',
     images: ['/nicolas-pluvert.jpg'],
     locale: 'fr_FR',
     type: 'website',

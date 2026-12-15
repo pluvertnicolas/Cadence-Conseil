@@ -8,20 +8,26 @@ const SECTIONS = ["accueil", "apropos", "offres", "realisations", "ecosysteme", 
 const NAV_LABELS = { accueil: "Accueil", apropos: "À propos", offres: "Offres", ecosysteme: "Écosystème", parcours: "Parcours", realisations: "Réalisations", contact: "Contact" };
 
 const PACKAGES = [
-  { id: "audit", n: "01", title: "Audit & Stratégie Média", sub: "Point de départ", desc: "Diagnostic complet de votre écosystème média. Mix canal, performances, outils, organisation. Livrable : recommandation stratégique actionnable avec plan d'action priorisé.", deliverables: ["Audit de l'existant (mix média, KPIs, outils)", "Benchmark sectoriel", "Recommandation stratégique", "Plan d'action priorisé"], ideal: "Agences, régies et ad tech qui veulent un regard extérieur senior avant d'engager des budgets ou de revoir leur organisation.", format: "Mission courte, 2 à 4 semaines" },
-  { id: "pilotage", n: "02", title: "Pilotage & Performance", sub: "Exécution maîtrisée", desc: "Coordination de vos dispositifs multicanaux, display, vidéo, CTV, DOOH, social. J'élabore les plans, j'anime les équipes trading et assure le suivi des KPIs de bout en bout.", deliverables: ["Plan média multicanaux", "Coordination des équipes trading", "Suivi de performance en continu", "Reporting et recommandations d'optimisation"], ideal: "Agences et ad tech avec des campagnes actives qui manquent de bande passante.", format: "Temps partagé, 2 à 3 jours par semaine" },
-  { id: "relation", n: "03", title: "Relation Client & Satisfaction", sub: "Avantage structurel", desc: "Structuration de vos process de suivi client : rituels, indicateurs de satisfaction, formation des équipes. Transformer la relation client en levier de rétention.", deliverables: ["Audit des process CSM existants", "Rituels clients (kick-off, bilans, post-mortem)", "Indicateurs NPS et NRR", "Formation et coaching des équipes"], ideal: "Agences et ad tech qui veulent réduire le churn et augmenter la valeur client.", format: "Mission de 1 à 3 mois" },
-  { id: "conseil", n: "04", title: "Conseil & Développement d'Offre", sub: "Croissance structurée", desc: "Accompagnement stratégique sur votre positionnement, l'évolution de vos offres et l'identification de partenariats à valeur. Une perspective externe senior, nourrie de 10 ans de terrain en agence et ad tech.", deliverables: ["Analyse de positionnement", "Stratégie d'évolution d'offre", "Identification de partenariats stratégiques", "Business plan et roadmap"], ideal: "Agences ou ad tech en phase de structuration ou de pivot stratégique.", format: "Accompagnement mensuel" },
-  { id: "ops", n: "05", title: "Process & Automatisation IA", sub: "Opérations augmentées", desc: "Audit de vos process sales, supply, opérations et CSM, puis mise en place d'outils agentiques dans chaque pôle et entre les pôles. Objectif : harmoniser les process et libérer du temps pour les équipes commerciales et opérations.", deliverables: ["Audit des process et irritants par pôle", "Cartographie des tâches automatisables", "Workflows IA déployés et documentés", "Adoption et formation des équipes"], ideal: "Ad tech, régies et agences dont les équipes passent trop de temps sur des tâches répétitives.", format: "Audit puis déploiement, 1 à 3 mois" },
+  { id: "ia", n: "01", title: "IA & Opérations Média", sub: "Opérations augmentées", desc: "Audit de vos process sales, supply, opérations et CSM, puis déploiement de workflows IA dans chaque pôle et entre les pôles. Je ne livre pas un outil : je fais en sorte que les équipes l'utilisent, et je mesure le temps gagné.", deliverables: ["Cartographie des process et des irritants par pôle", "Cas d'usage IA chiffrés en heures gagnées", "Workflows IA en production et documentés", "Formation, référents internes et suivi de l'adoption"], ideal: "Agences, régies et ad tech dont les équipes passent trop de temps sur des tâches répétitives : briefs, plans média, reporting, relances.", format: "Diagnostic 5 jours, puis déploiement par pôle sur 6 à 8 semaines" },
+  { id: "ctv", n: "02", title: "CTV & Partenariats", sub: "Offre et supply", desc: "Structuration ou lancement de votre offre CTV : sourcing de la supply premium, construction et activation des partenariats ad tech, outils de recommandation de plans média, pricing et maîtrise de la marge. 6 mois de supply CTV France et US en 2026, après le lancement de l'offre CTV de Mozoo.", deliverables: ["Cartographie de la supply CTV et des partenaires", "Offre CTV packagée : formats, ciblages, pricing", "Outil de recommandation de plans média CTV", "Activation et suivi des partenariats"], ideal: "Agences et trading desks qui lancent la CTV, ad tech qui ouvrent le marché français, éditeurs et plateformes qui monétisent leur inventaire.", format: "Mission de 4 à 8 semaines ou temps partagé" },
+  { id: "ops", n: "03", title: "Direction des Opérations à temps partagé", sub: "Pilotage senior", desc: "Un directeur des opérations média intégré à vos équipes, 2 à 3 jours par semaine. Organisation des équipes, rituels clients, pilotage de la marge et IA intégrée au quotidien. Le niveau d'un directeur des opérations, sans le coût d'un recrutement.", deliverables: ["Organisation et rituels des équipes ops", "Process de suivi client (kick off, bilans, post mortem)", "Pilotage de la marge et des KPIs", "Intégration de l'IA dans les routines"], ideal: "Agences et ad tech sans directeur des opérations, ou en phase de croissance ou de pivot.", format: "Temps partagé, 2 à 3 jours par semaine, 3 à 6 mois" },
+  { id: "audit", n: "04", title: "Audit & Stratégie Média", sub: "Point de départ", desc: "Diagnostic complet de votre écosystème média. Mix canal, performances, outils, organisation. Livrable : recommandation stratégique actionnable avec plan d'action priorisé.", deliverables: ["Audit de l'existant (mix média, KPIs, outils)", "Benchmark sectoriel", "Recommandation stratégique", "Plan d'action priorisé"], ideal: "Annonceurs et agences qui veulent un regard extérieur senior avant d'engager des budgets ou de revoir leur organisation.", format: "Mission courte, 2 à 4 semaines" },
 ];
 
 const REALISATIONS = [
   {
-    title: "Harmonisation des process média",
+    title: "Process média augmentés par l'IA",
     ctx: "Olyzon · 2026",
     result: "<3 mois",
     resultLabel: "PROCESS MÉDIA AUTOMATISÉS",
-    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Mise en place d'outils agentiques pour harmoniser et automatiser les process : génération des médiaplans et inclusion lists, suivi des briefs, relances et statuts. Objectif : fluidifier la création des plans média pour les équipes commerciales et opérations."
+    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Déploiement d'outils agentiques adoptés par les équipes commerciales et opérations : génération des plans média et inclusion lists, suivi des briefs, relances et statuts."
+  },
+  {
+    title: "Supply CTV France et US",
+    ctx: "Olyzon · 2026",
+    result: "FR+US",
+    resultLabel: "SUPPLY CTV STRUCTURÉE",
+    desc: "Organisation de la supply CTV premium et des partenariats plateformes, outil de recommandation de plans média CTV pour la France et les US, pilotage de la marge. Campagnes pour des marques de luxe et lifestyle."
   },
   {
     title: "Lancement NOVO19",
@@ -68,8 +74,8 @@ const REALISATIONS = [
 ];
 
 const MILESTONES = [
-  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Harmonisation et automatisation des process média via des outils agentiques, pour fluidifier la création des plans média des équipes commerciales et opérations.", current: true },
-  { year: "2025", role: "Fondateur", co: "Cadence Conseil", desc: "Lancement de Cadence Conseil. Accompagnement d'agences, d'annonceurs et d'acteurs ad tech sur la stratégie média et la relation client.", current: true },
+  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Organisation de la supply CTV France et US, outil de recommandation de plans média, process automatisés et adoptés via des outils agentiques.", current: true },
+  { year: "2025", role: "Fondateur", co: "Cadence Conseil", desc: "Lancement de Cadence Conseil. Accompagnement d'agences, de régies et d'acteurs ad tech sur l'IA appliquée aux opérations, la CTV et la stratégie média.", current: true },
   { year: "2024", role: "Directeur du Planning et de la Stratégie Média", co: "Olyn Group · Mozoo", desc: "+5M€ budget, 250+ campagnes/an, 8 pers." },
   { year: "2023", role: "Directeur des Opérations", co: "Mozoo", desc: "Partenariats ad tech, lancement offre vidéo." },
   { year: "2019", role: "Directeur de Projets CSM", co: "Mozoo", desc: "+10% CA annuel, NRR >110%." },
@@ -285,13 +291,13 @@ export default function NPConsultingV6() {
       <section id="accueil" style={{ minHeight:"100vh", display:"flex", flexDirection:"column", justifyContent:"flex-end", paddingBottom:0, paddingTop:80 }}>
         <div className="w" style={{ paddingBottom:48 }}>
           <Reveal>
-            <div className="tag">Consultant indépendant · Bordeaux</div>
+            <div className="tag">Consultant indépendant · Média, CTV & IA · Bordeaux et Paris</div>
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="hero-h1" style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(80px,14vw,176px)", fontWeight:900, lineHeight:0.88, letterSpacing:"-3px", marginBottom:0, textTransform:"uppercase", color:"#111", maxWidth:1200 }}>
-              STRATÉGIE<br />
+              OPÉRATIONS<br />
               <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>MÉDIA</span><br />
-              & OPÉRATIONS
+              CTV & IA
             </h1>
           </Reveal>
         </div>
@@ -300,7 +306,7 @@ export default function NPConsultingV6() {
         <Reveal delay={0.15}>
           <div className="marquee-wrap">
             <div className="marquee-track">
-              {Array(2).fill(["Stratégie média","Performance","Relation client","Pilotage multicanaux","Supply CTV","Process & IA","Cadence Conseil","Bordeaux · Paris","10 ans d'expérience","Display · Vidéo · CTV · DOOH"]).flat().map((item, i) => (
+              {Array(2).fill(["IA & Opérations","Supply CTV","Partenariats ad tech","Adoption des équipes","Stratégie média","Direction des opérations","Cadence Conseil","Bordeaux · Paris","10 ans d'expérience","France · US"]).flat().map((item, i) => (
                 <span key={i} className="marquee-item">{item} <span className="marquee-dot">·</span></span>
               ))}
             </div>
@@ -311,7 +317,7 @@ export default function NPConsultingV6() {
           <Reveal delay={0.2}>
             <div style={{ display:"flex", gap:64, alignItems:"flex-start", flexWrap:"wrap" }}>
               <p className="body-text" style={{ maxWidth:440 }}>
-                10 ans en agence digitale parisienne, à piloter des stratégies média multicanaux et des équipes opérationnelles. +5M€ de budget média géré par an, +250 campagnes coordonnées, des clients qui restent et une croissance qui se mesure.
+                J'aide les agences, régies et acteurs ad tech à faire tourner leurs opérations plus vite : l'IA intégrée dans les process et adoptée par les équipes, une offre CTV qui tient la route. 10 ans en agence digitale, +5M€ de budget média piloté par an, et en 2026 la supply CTV France et US d'une plateforme de decisioning.
               </p>
               <div style={{ display:"flex", gap:12, flexWrap:"wrap", paddingTop:2 }}>
                 <button className="btn" onClick={() => go("contact")}>Discutons →</button>
@@ -368,19 +374,19 @@ export default function NPConsultingV6() {
                 <div className="tag">À propos</div>
                 <h2 style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(48px,6vw,80px)", fontWeight:900, lineHeight:0.9, letterSpacing:"-1px", textTransform:"uppercase", color:"#EEECE8", marginBottom:32 }}>
                   CONSULTANT<br />
-                  <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>MÉDIA & OPS</span>
+                  <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>OPS, CTV & IA</span>
                 </h2>
                 <p style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:22, fontWeight:400, fontStyle:"italic", lineHeight:1.4, color:"rgba(238,236,232,0.6)", marginBottom:28, maxWidth:500 }}>
-                  Ex directeur de la stratégie média, j'interviens sur l'ensemble du dispositif : de la recommandation au pilotage, jusqu'à l'organisation des équipes qui l'exécutent.
+                  Ex directeur des opérations et de la stratégie média, j'interviens là où se joue la marge : les process, les outils et les équipes qui exécutent.
                 </p>
                 <p className="body-text" style={{ color:"rgba(238,236,232,0.5)", marginBottom:20 }}>
                   D'account manager à directeur de la stratégie média et des opérations, j'ai construit mon expertise autour de la relation client, de la connaissance accrue de l'écosystème média, du pilotage de budget média et de la structuration d'équipe.
                 </p>
                 <p className="body-text" style={{ color:"rgba(238,236,232,0.5)", marginBottom:40 }}>
-                  Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences, avec un objectif commun : gagner en efficacité sur les dispositifs média, les opérations et la relation client.
+                  En 2026, j'ai organisé la supply CTV France et US d'une plateforme de decisioning et déployé des outils agentiques adoptés par ses équipes. Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences sur l'IA appliquée aux opérations, la CTV et les partenariats.
                 </p>
                 <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
-                  {["Stratégie média","Pilotage multicanaux","Relation client CSM","Performance reporting","Développement d'offre","Partenariats ad tech","Supply CTV","Automatisation IA","Management d'équipe","Recrutement","Gouvernance & board"].map((c, i) => (
+                  {["IA & process","Adoption des outils","Supply CTV","Partenariats ad tech","Développement d'offre","Stratégie média","Direction des opérations","Relation client CSM","Management d'équipe","Gouvernance & board"].map((c, i) => (
                     <span key={i} className="pill" style={{ borderColor:"rgba(238,236,232,0.15)", color:"rgba(238,236,232,0.4)" }}>{c}</span>
                   ))}
                 </div>
@@ -400,7 +406,7 @@ export default function NPConsultingV6() {
                 <h2 className="h2">OFFRES</h2>
               </div>
               <p className="body-text" style={{ maxWidth:360, textAlign:"right" }}>
-                5 offres modulables. Chaque mission commence par un échange de cadrage sans engagement.
+                4 offres modulables. Chaque mission commence par un échange de cadrage sans engagement. Automatisation pour TPE et PME : forfaits sur demande.
               </p>
             </div>
           </Reveal>
