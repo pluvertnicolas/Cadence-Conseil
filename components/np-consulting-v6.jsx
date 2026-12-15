@@ -9,7 +9,7 @@ const NAV_LABELS = { accueil: "Accueil", apropos: "À propos", offres: "Offres",
 
 const PACKAGES = [
   { id: "ia", n: "01", title: "IA & Opérations Média", sub: "Opérations augmentées", desc: "Audit de vos process sales, supply, opérations et CSM, puis déploiement de workflows IA dans chaque pôle et entre les pôles. Je ne livre pas un outil : je fais en sorte que les équipes l'utilisent, et je mesure le temps gagné.", deliverables: ["Cartographie des process et des irritants par pôle", "Cas d'usage IA chiffrés en heures gagnées", "Workflows IA en production et documentés", "Formation, référents internes et suivi de l'adoption"], ideal: "Agences, régies et ad tech dont les équipes passent trop de temps sur des tâches répétitives : briefs, plans média, reporting, relances.", format: "Diagnostic 5 jours, puis déploiement par pôle sur 6 à 8 semaines" },
-  { id: "ctv", n: "02", title: "CTV & Partenariats", sub: "Offre et supply", desc: "Structuration ou lancement de votre offre CTV : sourcing de la supply premium, construction et activation des partenariats ad tech, outils de recommandation de plans média, pricing et maîtrise de la marge. 6 mois de supply CTV France et US en 2026, après le lancement de l'offre CTV de Mozoo.", deliverables: ["Cartographie de la supply CTV et des partenaires", "Offre CTV packagée : formats, ciblages, pricing", "Outil de recommandation de plans média CTV", "Activation et suivi des partenariats"], ideal: "Agences et trading desks qui lancent la CTV, ad tech qui ouvrent le marché français, éditeurs et plateformes qui monétisent leur inventaire.", format: "Mission de 4 à 8 semaines ou temps partagé" },
+  { id: "ctv", n: "02", title: "CTV & Partenariats", sub: "Offre et supply", desc: "Structuration ou lancement de votre offre CTV : sourcing de la supply premium, construction et activation des partenariats ad tech, outils de recommandation de plans média, pricing et maîtrise de la marge. Une expertise construite avec le lancement de l'offre CTV de Mozoo, puis 6 mois au sein des équipes supply d'une plateforme de decisioning CTV.", deliverables: ["Cartographie de la supply CTV et des partenaires", "Offre CTV packagée : formats, ciblages, pricing", "Outil de recommandation de plans média CTV", "Activation et suivi des partenariats"], ideal: "Agences et trading desks qui lancent la CTV, ad tech qui ouvrent le marché français, éditeurs et plateformes qui monétisent leur inventaire.", format: "Mission de 4 à 8 semaines ou temps partagé" },
   { id: "ops", n: "03", title: "Direction des Opérations à temps partagé", sub: "Pilotage senior", desc: "Un directeur des opérations média intégré à vos équipes, 2 à 3 jours par semaine. Organisation des équipes, rituels clients, pilotage de la marge et IA intégrée au quotidien. Le niveau d'un directeur des opérations, sans le coût d'un recrutement.", deliverables: ["Organisation et rituels des équipes ops", "Process de suivi client (kick off, bilans, post mortem)", "Pilotage de la marge et des KPIs", "Intégration de l'IA dans les routines"], ideal: "Agences et ad tech sans directeur des opérations, ou en phase de croissance ou de pivot.", format: "Temps partagé, 2 à 3 jours par semaine, 3 à 6 mois" },
   { id: "audit", n: "04", title: "Audit & Stratégie Média", sub: "Point de départ", desc: "Diagnostic complet de votre écosystème média. Mix canal, performances, outils, organisation. Livrable : recommandation stratégique actionnable avec plan d'action priorisé.", deliverables: ["Audit de l'existant (mix média, KPIs, outils)", "Benchmark sectoriel", "Recommandation stratégique", "Plan d'action priorisé"], ideal: "Annonceurs et agences qui veulent un regard extérieur senior avant d'engager des budgets ou de revoir leur organisation.", format: "Mission courte, 2 à 4 semaines" },
   { id: "pme", n: "05", title: "Automatisation TPE & PME", sub: "Gagner du temps", desc: "Automatisation des tâches qui vous prennent du temps chaque semaine : CRM, base clients, suivi de stock, gestion des leads et relances. Avec des outils légers, adaptés à votre façon de travailler, que vous gardez en main sans dépendre d'un prestataire.", deliverables: ["Audit des tâches répétitives", "CRM ou base de données structurée", "Workflows de suivi et de relance", "Prise en main et documentation"], ideal: "Dirigeants de TPE et PME, indépendants qui se lancent et veulent structurer leur activité dès le départ.", format: "Forfait en 3 niveaux, 2 à 6 semaines" },
@@ -17,18 +17,11 @@ const PACKAGES = [
 
 const REALISATIONS = [
   {
-    title: "Process média augmentés par l'IA",
+    title: "Automatisation des process CTV",
     ctx: "Olyzon · 2026",
-    result: "<3 mois",
-    resultLabel: "PROCESS MÉDIA AUTOMATISÉS",
-    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Déploiement d'outils agentiques adoptés par les équipes commerciales et opérations : génération des plans média et inclusion lists, suivi des briefs, relances et statuts."
-  },
-  {
-    title: "Supply CTV France et US",
-    ctx: "Olyzon · 2026",
-    result: "FR+US",
-    resultLabel: "SUPPLY CTV STRUCTURÉE",
-    desc: "Organisation de la supply CTV premium et des partenariats plateformes, outil de recommandation de plans média CTV pour la France et les US, pilotage de la marge. Campagnes pour des marques de luxe et lifestyle."
+    result: "6 mois",
+    resultLabel: "AVANT VENTE ET LANCEMENT",
+    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Au sein des équipes et en lien avec la direction supply, contribution à l'automatisation des process d'avant vente et de mise en place des campagnes : media planning, listes de chaînes adaptées, environnements de décision, respect des partenariats. Objectif : fluidifier le lancement des campagnes."
   },
   {
     title: "Lancement NOVO19",
@@ -75,7 +68,7 @@ const REALISATIONS = [
 ];
 
 const MILESTONES = [
-  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Organisation de la supply CTV France et US, outil de recommandation de plans média, process automatisés et adoptés via des outils agentiques.", current: true },
+  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Au sein des équipes supply, contribution à l'automatisation des process d'avant vente et de mise en place des campagnes CTV.", current: true },
   { year: "2025", role: "Fondateur", co: "Cadence Conseil", desc: "Lancement de Cadence Conseil. Accompagnement d'agences, de régies et d'acteurs ad tech sur l'IA appliquée aux opérations, la CTV et la stratégie média.", current: true },
   { year: "2024", role: "Directeur du Planning et de la Stratégie Média", co: "Olyn Group · Mozoo", desc: "+5M€ budget, 250+ campagnes/an, 8 pers." },
   { year: "2023", role: "Directeur des Opérations", co: "Mozoo", desc: "Partenariats ad tech, lancement offre vidéo." },
@@ -318,7 +311,7 @@ export default function NPConsultingV6() {
           <Reveal delay={0.2}>
             <div style={{ display:"flex", gap:64, alignItems:"flex-start", flexWrap:"wrap" }}>
               <p className="body-text" style={{ maxWidth:440 }}>
-                J'aide les agences, régies et acteurs ad tech à faire tourner leurs opérations plus vite : l'IA intégrée dans les process et adoptée par les équipes, une offre CTV qui tient la route. 10 ans en agence digitale, +5M€ de budget média piloté par an, et en 2026 la supply CTV France et US d'une plateforme de decisioning.
+                J'aide les agences, régies et acteurs ad tech à faire tourner leurs opérations plus vite : l'IA intégrée dans les process et adoptée par les équipes, une offre CTV qui tient la route. 10 ans en agence digitale, +5M€ de budget média piloté par an, et en 2026, 6 mois au sein des équipes supply d'une plateforme de decisioning CTV.
               </p>
               <div style={{ display:"flex", gap:12, flexWrap:"wrap", paddingTop:2 }}>
                 <button className="btn" onClick={() => go("contact")}>Discutons →</button>
@@ -384,7 +377,7 @@ export default function NPConsultingV6() {
                   D'account manager à directeur de la stratégie média et des opérations, j'ai construit mon expertise autour de la relation client, de la connaissance accrue de l'écosystème média, du pilotage de budget média et de la structuration d'équipe.
                 </p>
                 <p className="body-text" style={{ color:"rgba(238,236,232,0.5)", marginBottom:40 }}>
-                  En 2026, j'ai organisé la supply CTV France et US d'une plateforme de decisioning et déployé des outils agentiques adoptés par ses équipes. Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences sur l'IA appliquée aux opérations, la CTV et les partenariats.
+                  En 2026, au sein des équipes supply d'une plateforme de decisioning CTV, j'ai contribué à automatiser les process d'avant vente et de lancement des campagnes. Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences sur l'IA appliquée aux opérations, la CTV et les partenariats.
                 </p>
                 <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
                   {["IA & process","Adoption des outils","Supply CTV","Partenariats ad tech","Développement d'offre","Stratégie média","Direction des opérations","Relation client CSM","Management d'équipe","Gouvernance & board"].map((c, i) => (
