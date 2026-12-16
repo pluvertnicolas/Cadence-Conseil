@@ -76,6 +76,12 @@ const MILESTONES = [
   { year: "2017", role: "Key Account Manager", co: "Mozoo", desc: "Portefeuilles clients agences et annonceurs." },
 ];
 
+// Témoignages clients : ajouter un objet par client, avec son accord écrit.
+// Exemple : { quote: "Texte du témoignage.", name: "Prénom Nom", role: "Poste", company: "Entreprise" },
+// Tant que la liste est vide, la section ne s'affiche pas.
+const TESTIMONIALS = [
+];
+
 const CLIENTS = { "Big 6": ["Havas","Publicis","GroupM WPP","Dentsu","Omnicom","IPG"], "Agences indép.": ["Artefact","Space","Mazarine Digitale"], "Annonceurs": ["Deezer","Chanel","Cdiscount","Commission européenne","ALL Accor"], "Ad tech": ["Olyzon"] };
 const PARTNERSHIPS = { "Tech": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","Olyzon","366"], "RSE": ["Scope3","AdForGood"] };
 
@@ -471,6 +477,31 @@ export default function NPConsultingV6() {
           </div>
         </div>
       </section>
+
+      {/* TÉMOIGNAGES */}
+      {TESTIMONIALS.length > 0 && (
+      <section id="temoignages" style={{ padding:"120px 0" }}>
+        <div className="w">
+          <Reveal>
+            <div className="tag">Ils en parlent</div>
+            <h2 className="h2">TÉMOIGNAGES</h2>
+          </Reveal>
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))", gap:24, marginTop:48 }}>
+            {TESTIMONIALS.map((t, i) => (
+              <Reveal key={i} delay={i * 0.08}>
+                <div style={{ border:"2px solid #111", padding:40, background:"#fff", height:"100%", display:"flex", flexDirection:"column", justifyContent:"space-between", gap:32 }}>
+                  <p style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:22, fontStyle:"italic", lineHeight:1.4, color:"#131411" }}>« {t.quote} »</p>
+                  <div>
+                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:16, fontWeight:800, textTransform:"uppercase", letterSpacing:1, color:"#111" }}>{t.name}</div>
+                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, letterSpacing:3, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginTop:4 }}>{t.role} · {t.company}</div>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      )}
 
       {/* ÉCOSYSTÈME */}
       <section id="ecosysteme" style={{ padding:"120px 0" }}>
