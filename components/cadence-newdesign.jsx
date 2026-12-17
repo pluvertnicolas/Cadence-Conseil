@@ -148,8 +148,8 @@ export default function CadenceNewDesign() {
         html { scroll-behavior:smooth; }
         body { background:${C.paper}; }
         ::selection { background:${C.green}; color:${C.paper}; }
-        .site { font-family:'Inter', 'Helvetica Neue', Arial, sans-serif; background:${C.paper}; color:${C.ink}; min-height:100vh; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
-        .serif { font-family:'Instrument Serif', Georgia, serif; font-weight:400; }
+        .site { font-family:'Karla', 'Helvetica Neue', Arial, sans-serif; background:${C.paper}; color:${C.ink}; min-height:100vh; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+        .serif { font-family:'Karla',sans-serif; font-weight:800; }
         .w { max-width:1200px; margin:0 auto; padding:0 48px; }
 
         /* NAV */
@@ -157,7 +157,7 @@ export default function CadenceNewDesign() {
         .nav.sc { background:rgba(238,236,232,.94); backdrop-filter:blur(10px); border-color:rgba(17,17,17,.08); padding:14px 0; }
         .nav-in { display:flex; align-items:center; justify-content:space-between; gap:24px; }
         .brand { cursor:pointer; line-height:1.1; background:none; border:none; text-align:left; color:${C.ink}; }
-        .brand b { display:block; font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:24px; letter-spacing:.2px; }
+        .brand b { display:block; font-family:'Karla',sans-serif; font-weight:800; font-size:20px; letter-spacing:-.6px; }
         .brand small { font-size:10px; letter-spacing:2.5px; text-transform:uppercase; color:rgba(17,17,17,.5); }
         .links { display:flex; gap:32px; align-items:center; }
         .lk { background:none; border:none; cursor:pointer; font:inherit; font-size:13px; color:rgba(17,17,17,.65); letter-spacing:.3px; transition:color .2s; }
@@ -175,15 +175,15 @@ export default function CadenceNewDesign() {
         .hbg span { width:22px; height:1.5px; background:${C.ink}; display:block; }
         .mm { position:fixed; inset:0; background:${C.paper}; z-index:49; display:flex; flex-direction:column; justify-content:center; gap:18px; padding:0 32px; transform:translateY(-100%); transition:transform .4s cubic-bezier(.2,.8,.2,1); }
         .mm.open { transform:none; }
-        .mm button { font-family:'Instrument Serif',Georgia,serif; font-size:44px; background:none; border:none; text-align:left; color:${C.ink}; cursor:pointer; }
+        .mm button { font-family:'Karla',sans-serif; font-weight:800; font-size:40px; letter-spacing:-1.2px; background:none; border:none; text-align:left; color:${C.ink}; cursor:pointer; }
 
         /* HERO */
         .hero { padding:150px 0 80px; }
         .hero-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:72px; align-items:center; }
         .kicker { font-size:11px; letter-spacing:3px; text-transform:uppercase; color:rgba(17,17,17,.55); margin-bottom:28px; display:flex; align-items:center; gap:12px; }
         .kicker::before { content:''; width:32px; height:1px; background:${C.green}; }
-        .name { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:clamp(64px,8.5vw,124px); line-height:.92; letter-spacing:-2px; }
-        .role { font-family:'Instrument Serif',Georgia,serif; font-style:italic; font-size:clamp(28px,3.2vw,42px); color:${C.green}; margin:18px 0 28px; line-height:1.1; }
+        .name { font-family:'Karla',sans-serif; font-weight:800; font-size:clamp(60px,8vw,116px); line-height:.9; letter-spacing:-4px; }
+        .role { font-family:'Karla',sans-serif; font-weight:700; font-size:clamp(24px,2.8vw,36px); letter-spacing:-.8px; color:${C.green}; margin:18px 0 28px; line-height:1.1; }
         .lead { font-size:16px; line-height:1.75; color:rgba(17,17,17,.68); max-width:520px; margin-bottom:36px; }
         .hero-ctas { display:flex; gap:12px; flex-wrap:wrap; }
         .portrait { position:relative; isolation:isolate; }
@@ -194,7 +194,7 @@ export default function CadenceNewDesign() {
         .stats { display:grid; grid-template-columns:repeat(4,1fr); margin-top:110px; border-top:1px solid rgba(17,17,17,.15); }
         .stat { padding:28px 24px 0 0; }
         .stat + .stat { padding-left:24px; border-left:1px solid rgba(17,17,17,.1); }
-        .stat b { display:block; font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:clamp(40px,4.5vw,58px); line-height:1; }
+        .stat b { display:block; font-family:'Karla',sans-serif; font-weight:800; font-size:clamp(40px,4.5vw,58px); line-height:1; letter-spacing:-2px; }
         .stat span { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:rgba(17,17,17,.5); }
 
         /* SECTIONS */
@@ -203,13 +203,13 @@ export default function CadenceNewDesign() {
         .sh { margin-bottom:64px; max-width:820px; }
         .sh-label { font-size:12px; letter-spacing:3px; text-transform:uppercase; font-weight:500; margin-bottom:20px; color:${C.ink}; }
         .sh-label span { color:${C.green}; font-weight:600; }
-        .sh-title { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:clamp(38px,4.6vw,62px); line-height:1.04; letter-spacing:-.8px; }
+        .sh-title { font-family:'Karla',sans-serif; font-weight:800; font-size:clamp(34px,4.2vw,56px); line-height:1.02; letter-spacing:-1.6px; }
         .body { font-size:15px; line-height:1.8; color:rgba(17,17,17,.66); }
         .mini { font-size:11px; letter-spacing:2.5px; text-transform:uppercase; color:${C.green}; font-weight:600; margin-bottom:14px; }
 
         /* ABOUT */
         .about { display:grid; grid-template-columns:1fr 1.2fr; gap:80px; }
-        .quote { font-family:'Instrument Serif',Georgia,serif; font-style:italic; font-size:clamp(26px,2.6vw,34px); line-height:1.3; color:${C.ink}; border-left:2px solid ${C.green}; padding-left:28px; }
+        .quote { font-family:'Karla',sans-serif; font-weight:600; font-size:clamp(22px,2.2vw,28px); letter-spacing:-.4px; line-height:1.3; color:${C.ink}; border-left:2px solid ${C.green}; padding-left:28px; }
         .edu { margin-top:48px; }
         .edu li { list-style:none; padding:14px 0; border-bottom:1px solid rgba(17,17,17,.1); font-size:14px; color:rgba(17,17,17,.75); }
         .skills { display:flex; flex-wrap:wrap; gap:8px; margin-top:40px; }
@@ -223,12 +223,12 @@ export default function CadenceNewDesign() {
         .offer:hover { box-shadow:0 18px 40px rgba(17,17,17,.07); }
         .offer-top { aspect-ratio:16/9; background:${C.green}; color:${C.paper}; display:flex; flex-direction:column; justify-content:space-between; padding:24px 28px; position:relative; overflow:hidden; }
         .offer:nth-child(2n) .offer-top { background:${C.ink}; }
-        .offer-top .n { font-family:'Instrument Serif',Georgia,serif; font-size:88px; line-height:.8; opacity:.95; }
+        .offer-top .n { font-family:'Karla',sans-serif; font-weight:800; font-size:80px; line-height:.8; letter-spacing:-3px; opacity:.95; }
         .offer-top .sub { font-size:11px; letter-spacing:2.5px; text-transform:uppercase; opacity:.7; }
         .offer-top::after { content:''; position:absolute; right:-60px; top:-60px; width:200px; height:200px; border:1px solid rgba(238,236,232,.18); border-radius:50%; }
         .offer.wide .offer-top { aspect-ratio:auto; min-height:180px; }
         .offer-body { padding:28px; display:flex; flex-direction:column; flex:1; }
-        .offer h3 { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:28px; line-height:1.1; margin-bottom:14px; }
+        .offer h3 { font-family:'Karla',sans-serif; font-weight:800; font-size:24px; line-height:1.12; letter-spacing:-.7px; margin-bottom:14px; }
         .offer .body { font-size:14px; flex:1; }
         .more { margin-top:22px; background:none; border:none; border-top:1px solid rgba(17,17,17,.12); padding-top:16px; text-align:left; cursor:pointer; font:inherit; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:${C.green}; font-weight:600; display:flex; justify-content:space-between; }
         .det { overflow:hidden; transition:max-height .5s cubic-bezier(.2,.8,.2,1), opacity .4s; }
@@ -246,7 +246,7 @@ export default function CadenceNewDesign() {
         .case-vis { background:${C.green}; color:${C.paper}; padding:40px; display:flex; flex-direction:column; justify-content:flex-end; position:relative; overflow:hidden; }
         .case:nth-child(3n+2) .case-vis { background:${C.ink}; }
         .case:nth-child(3n+3) .case-vis { background:${C.greenLight}; color:${C.ink}; }
-        .case-vis .big { font-family:'Instrument Serif',Georgia,serif; font-size:clamp(64px,7vw,104px); line-height:.9; letter-spacing:-2px; }
+        .case-vis .big { font-family:'Karla',sans-serif; font-weight:800; font-size:clamp(56px,6.4vw,96px); line-height:.9; letter-spacing:-3px; }
         .case-vis .lbl { font-size:11px; letter-spacing:2.5px; text-transform:uppercase; opacity:.75; margin-top:10px; }
         .case-vis .idx { position:absolute; top:32px; left:40px; font-size:12px; letter-spacing:2px; opacity:.6; }
         .case-txt { padding:44px 48px; display:flex; flex-direction:column; justify-content:center; }
@@ -255,7 +255,7 @@ export default function CadenceNewDesign() {
 
         /* ECOSYSTEM */
         .eco { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
-        .eco h3 { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:30px; padding-bottom:16px; border-bottom:1px solid ${C.ink}; margin-bottom:8px; }
+        .eco h3 { font-family:'Karla',sans-serif; font-weight:800; font-size:26px; letter-spacing:-.7px; padding-bottom:16px; border-bottom:1px solid ${C.ink}; margin-bottom:8px; }
         .eco-row { display:grid; grid-template-columns:150px 1fr; gap:20px; padding:18px 0; border-bottom:1px solid rgba(17,17,17,.1); }
         .eco-row .cat { font-size:11px; letter-spacing:2px; text-transform:uppercase; color:${C.green}; font-weight:600; padding-top:3px; }
         .eco-row .its { font-size:14px; line-height:1.7; color:rgba(17,17,17,.75); }
@@ -265,13 +265,13 @@ export default function CadenceNewDesign() {
         .tl-item { display:grid; grid-template-columns:200px 1fr; gap:40px; padding:36px 0; border-bottom:1px solid rgba(17,17,17,.12); }
         .tl-meta { font-size:12px; letter-spacing:2px; text-transform:uppercase; color:rgba(17,17,17,.5); padding-top:6px; }
         .tl-meta .now { display:inline-flex; align-items:center; gap:8px; color:${C.green}; font-weight:600; }
-        .tl-co { font-family:'Instrument Serif',Georgia,serif; font-size:32px; line-height:1.1; margin-bottom:6px; }
+        .tl-co { font-family:'Karla',sans-serif; font-weight:800; font-size:28px; line-height:1.1; letter-spacing:-.8px; margin-bottom:6px; }
         .tl-role { font-size:13px; letter-spacing:1.5px; text-transform:uppercase; font-weight:600; color:${C.green}; margin-bottom:10px; }
 
         /* TESTIMONIALS */
         .testi { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:24px; }
-        .testi blockquote { background:${C.paper}; padding:40px; font-family:'Instrument Serif',Georgia,serif; font-size:24px; line-height:1.35; }
-        .testi cite { display:block; margin-top:24px; font-family:'Inter',sans-serif; font-style:normal; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:${C.green}; }
+        .testi blockquote { background:${C.paper}; padding:40px; font-family:'Karla',sans-serif; font-weight:600; font-size:24px; line-height:1.35; }
+        .testi cite { display:block; margin-top:24px; font-family:'Karla',sans-serif; font-style:normal; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:${C.green}; }
 
         /* CONTACT */
         .contact { background:${C.ink}; color:${C.paper}; }
@@ -294,7 +294,7 @@ export default function CadenceNewDesign() {
 
         footer { background:${C.ink}; color:rgba(238,236,232,.5); border-top:1px solid rgba(238,236,232,.1); padding:32px 0; font-size:12px; }
         .ft { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
-        .ft b { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:22px; color:${C.paper}; }
+        .ft b { font-family:'Karla',sans-serif; font-weight:800; font-size:22px; color:${C.paper}; }
         .ft a { color:rgba(238,236,232,.6); text-decoration:none; margin-left:24px; }
         .ft a:hover { color:${C.paper}; }
 
