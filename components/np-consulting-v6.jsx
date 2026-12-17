@@ -83,7 +83,7 @@ const TESTIMONIALS = [
 ];
 
 const CLIENTS = { "Big 6": ["Havas","Publicis","GroupM WPP","Dentsu","Omnicom","IPG"], "Agences indép.": ["Artefact","Space","Mazarine Digitale"], "Annonceurs": ["Deezer","Chanel","Cdiscount","Commission européenne","ALL Accor"], "Ad tech": ["Olyzon"] };
-const PARTNERSHIPS = { "Tech": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","Olyzon","366"], "RSE": ["Scope3","AdForGood"] };
+const PARTNERSHIPS = { "AdTech & IA Platform": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare","Olyzon"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","366"], "RSE": ["Scope3","AdForGood"] };
 
 
 // ===================== VERSION ANGLAISE =====================
@@ -119,7 +119,7 @@ const MILESTONES_EN = [
 ];
 
 const CLIENTS_EN = { "Big 6": ["Havas","Publicis","GroupM WPP","Dentsu","Omnicom","IPG"], "Independent agencies": ["Artefact","Space","Mazarine Digitale"], "Advertisers": ["Deezer","Chanel","Cdiscount","European Commission","ALL Accor"], "Ad tech": ["Olyzon"] };
-const PARTNERSHIPS_EN = { "Tech": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","Olyzon","366"], "CSR": ["Scope3","AdForGood"] };
+const PARTNERSHIPS_EN = { "AdTech & AI Platform": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare","Olyzon"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","366"], "CSR": ["Scope3","AdForGood"] };
 
 // Textes de l'interface, français puis anglais
 const UI = {
