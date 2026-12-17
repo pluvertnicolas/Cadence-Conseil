@@ -8,20 +8,20 @@ const SECTIONS = ["accueil", "apropos", "offres", "realisations", "ecosysteme", 
 const NAV_LABELS = { accueil: "Accueil", apropos: "À propos", offres: "Offres", ecosysteme: "Écosystème", parcours: "Parcours", realisations: "Réalisations", contact: "Contact" };
 
 const PACKAGES = [
-  { id: "audit", n: "01", title: "Audit & Stratégie Média", sub: "Point de départ", desc: "Diagnostic complet de votre écosystème média. Mix canal, performances, outils, organisation. Livrable : recommandation stratégique actionnable avec plan d'action priorisé.", deliverables: ["Audit de l'existant (mix média, KPIs, outils)", "Benchmark sectoriel", "Recommandation stratégique", "Plan d'action priorisé"], ideal: "Agences, régies et ad tech qui veulent un regard extérieur senior avant d'engager des budgets ou de revoir leur organisation.", format: "Mission courte, 2 à 4 semaines" },
-  { id: "pilotage", n: "02", title: "Pilotage & Performance", sub: "Exécution maîtrisée", desc: "Coordination de vos dispositifs multicanaux, display, vidéo, CTV, DOOH, social. J'élabore les plans, j'anime les équipes trading et assure le suivi des KPIs de bout en bout.", deliverables: ["Plan média multicanaux", "Coordination des équipes trading", "Suivi de performance en continu", "Reporting et recommandations d'optimisation"], ideal: "Agences et ad tech avec des campagnes actives qui manquent de bande passante.", format: "Temps partagé, 2 à 3 jours par semaine" },
-  { id: "relation", n: "03", title: "Relation Client & Satisfaction", sub: "Avantage structurel", desc: "Structuration de vos process de suivi client : rituels, indicateurs de satisfaction, formation des équipes. Transformer la relation client en levier de rétention.", deliverables: ["Audit des process CSM existants", "Rituels clients (kick-off, bilans, post-mortem)", "Indicateurs NPS et NRR", "Formation et coaching des équipes"], ideal: "Agences et ad tech qui veulent réduire le churn et augmenter la valeur client.", format: "Mission de 1 à 3 mois" },
-  { id: "conseil", n: "04", title: "Conseil & Développement d'Offre", sub: "Croissance structurée", desc: "Accompagnement stratégique sur votre positionnement, l'évolution de vos offres et l'identification de partenariats à valeur. Une perspective externe senior, nourrie de 10 ans de terrain en agence et ad tech.", deliverables: ["Analyse de positionnement", "Stratégie d'évolution d'offre", "Identification de partenariats stratégiques", "Business plan et roadmap"], ideal: "Agences ou ad tech en phase de structuration ou de pivot stratégique.", format: "Accompagnement mensuel" },
-  { id: "ops", n: "05", title: "Process & Automatisation IA", sub: "Opérations augmentées", desc: "Audit de vos process sales, supply, opérations et CSM, puis mise en place d'outils agentiques dans chaque pôle et entre les pôles. Objectif : harmoniser les process et libérer du temps pour les équipes commerciales et opérations.", deliverables: ["Audit des process et irritants par pôle", "Cartographie des tâches automatisables", "Workflows IA déployés et documentés", "Adoption et formation des équipes"], ideal: "Ad tech, régies et agences dont les équipes passent trop de temps sur des tâches répétitives.", format: "Audit puis déploiement, 1 à 3 mois" },
+  { id: "ia", n: "01", title: "IA & Opérations Média", sub: "Opérations augmentées", desc: "Audit de vos process sales, supply, opérations et CSM, puis déploiement de workflows IA dans chaque pôle et entre les pôles. Je ne livre pas un outil : je fais en sorte que les équipes l'utilisent, et je mesure le temps gagné.", deliverables: ["Cartographie des process et des irritants par pôle", "Cas d'usage IA chiffrés en heures gagnées", "Workflows IA en production et documentés", "Formation, référents internes et suivi de l'adoption"], ideal: "Agences, régies et ad tech dont les équipes passent trop de temps sur des tâches répétitives : briefs, plans média, reporting, relances.", format: "Diagnostic 5 jours, puis déploiement par pôle sur 6 à 8 semaines" },
+  { id: "ctv", n: "02", title: "CTV & Partenariats", sub: "Offre et supply", desc: "Structuration ou lancement de votre offre CTV : sourcing de la supply premium, construction et activation des partenariats ad tech, outils de recommandation de plans média, pricing et maîtrise de la marge. Une expertise construite avec le lancement de l'offre CTV de Mozoo, puis 6 mois au sein des équipes supply d'une plateforme de decisioning CTV.", deliverables: ["Cartographie de la supply CTV et des partenaires", "Offre CTV packagée : formats, ciblages, pricing", "Outil de recommandation de plans média CTV", "Activation et suivi des partenariats"], ideal: "Agences et trading desks qui lancent la CTV, ad tech qui ouvrent le marché français, éditeurs et plateformes qui monétisent leur inventaire.", format: "Mission de 4 à 8 semaines ou temps partagé" },
+  { id: "ops", n: "03", title: "Direction des Opérations à temps partagé", sub: "Pilotage senior", desc: "Un directeur des opérations média intégré à vos équipes, 2 à 3 jours par semaine. Organisation des équipes, rituels clients, pilotage de la marge et IA intégrée au quotidien. Le niveau d'un directeur des opérations, sans le coût d'un recrutement.", deliverables: ["Organisation et rituels des équipes ops", "Process de suivi client (kick off, bilans, post mortem)", "Pilotage de la marge et des KPIs", "Intégration de l'IA dans les routines"], ideal: "Agences et ad tech sans directeur des opérations, ou en phase de croissance ou de pivot.", format: "Temps partagé, 2 à 3 jours par semaine, 3 à 6 mois" },
+  { id: "audit", n: "04", title: "Audit & Stratégie Média", sub: "Point de départ", desc: "Diagnostic complet de votre écosystème média. Mix canal, performances, outils, organisation. Livrable : recommandation stratégique actionnable avec plan d'action priorisé.", deliverables: ["Audit de l'existant (mix média, KPIs, outils)", "Benchmark sectoriel", "Recommandation stratégique", "Plan d'action priorisé"], ideal: "Annonceurs et agences qui veulent un regard extérieur senior avant d'engager des budgets ou de revoir leur organisation.", format: "Mission courte, 2 à 4 semaines" },
+  { id: "pme", n: "05", title: "Automatisation & Adaptation des Process", sub: "TPE et PME", desc: "Automatisation des tâches qui vous prennent du temps chaque semaine : CRM, base clients, suivi de stock, gestion des leads et relances. Avec des outils légers, adaptés à votre façon de travailler, que vous gardez en main sans dépendre d'un prestataire.", deliverables: ["Audit des tâches répétitives", "CRM ou base de données structurée", "Workflows de suivi et de relance", "Prise en main et documentation"], ideal: "Dirigeants de TPE et PME, indépendants qui se lancent et veulent structurer leur activité dès le départ.", format: "Forfait en 3 niveaux, 2 à 6 semaines" },
 ];
 
 const REALISATIONS = [
   {
-    title: "Harmonisation des process média",
+    title: "Automatisation des process CTV",
     ctx: "Olyzon · 2026",
-    result: "<3 mois",
-    resultLabel: "PROCESS MÉDIA AUTOMATISÉS",
-    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Mise en place d'outils agentiques pour harmoniser et automatiser les process : génération des médiaplans et inclusion lists, suivi des briefs, relances et statuts. Objectif : fluidifier la création des plans média pour les équipes commerciales et opérations."
+    result: "6 mois",
+    resultLabel: "AVANT VENTE ET LANCEMENT",
+    desc: "Mission Supply & Operations pour Olyzon, plateforme de decisioning CTV (US et Europe). Au sein des équipes et en lien avec la direction supply, contribution à l'automatisation des process d'avant vente et de mise en place des campagnes : media planning, listes de chaînes adaptées, environnements de décision, respect des partenariats. Objectif : fluidifier le lancement des campagnes."
   },
   {
     title: "Lancement NOVO19",
@@ -68,16 +68,108 @@ const REALISATIONS = [
 ];
 
 const MILESTONES = [
-  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Harmonisation et automatisation des process média via des outils agentiques, pour fluidifier la création des plans média des équipes commerciales et opérations.", current: true },
-  { year: "2025", role: "Fondateur", co: "Cadence Conseil", desc: "Lancement de Cadence Conseil. Accompagnement d'agences, d'annonceurs et d'acteurs ad tech sur la stratégie média et la relation client.", current: true },
+  { year: "2026", role: "Consultant Supply & Operations", co: "Olyzon · Mission freelance", desc: "Plateforme de decisioning CTV. Au sein des équipes supply, contribution à l'automatisation des process d'avant vente et de mise en place des campagnes CTV.", current: true },
+  { year: "2025", role: "Fondateur", co: "Cadence Conseil", desc: "Lancement de Cadence Conseil. Accompagnement d'agences, de régies et d'acteurs ad tech sur l'IA appliquée aux opérations, la CTV et la stratégie média.", current: true },
   { year: "2024", role: "Directeur du Planning et de la Stratégie Média", co: "Olyn Group · Mozoo", desc: "+5M€ budget, 250+ campagnes/an, 8 pers." },
   { year: "2023", role: "Directeur des Opérations", co: "Mozoo", desc: "Partenariats ad tech, lancement offre vidéo." },
   { year: "2019", role: "Directeur de Projets CSM", co: "Mozoo", desc: "+10% CA annuel, NRR >110%." },
   { year: "2017", role: "Key Account Manager", co: "Mozoo", desc: "Portefeuilles clients agences et annonceurs." },
 ];
 
+// Témoignages clients : ajouter un objet par client, avec son accord écrit.
+// Exemple : { quote: "Texte du témoignage.", quoteEn: "Testimonial in English.", name: "Prénom Nom", role: "Poste", roleEn: "Job title", company: "Entreprise" },
+// Tant que la liste est vide, la section ne s'affiche pas.
+const TESTIMONIALS = [
+];
+
 const CLIENTS = { "Big 6": ["Havas","Publicis","GroupM WPP","Dentsu","Omnicom","IPG"], "Agences indép.": ["Artefact","Space","Mazarine Digitale"], "Annonceurs": ["Deezer","Chanel","Cdiscount","Commission européenne","ALL Accor"], "Ad tech": ["Olyzon"] };
-const PARTNERSHIPS = { "Tech": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","Olyzon","366"], "RSE": ["Scope3","AdForGood"] };
+const PARTNERSHIPS = { "AdTech & IA Platform": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare","Olyzon"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","366"], "RSE": ["Scope3","AdForGood"] };
+
+
+// ===================== VERSION ANGLAISE =====================
+// Pour modifier un texte anglais, faire Ctrl+F sur le texte et le changer ici.
+
+const NAV_LABELS_EN = { accueil: "Home", apropos: "About", offres: "Services", ecosysteme: "Ecosystem", parcours: "Career", realisations: "Case studies", contact: "Contact" };
+
+const PACKAGES_EN = [
+  { id: "ia", n: "01", title: "AI & Media Operations", sub: "Augmented operations", desc: "Audit of your sales, supply, operations and CSM processes, then rollout of AI workflows within and across teams. I don't just hand over a tool: I make sure teams actually use it, and I measure the time saved.", deliverables: ["Process and pain point mapping by team", "AI use cases quantified in hours saved", "AI workflows in production and documented", "Training, internal champions and adoption tracking"], ideal: "Agencies, media sales houses and ad tech companies whose teams spend too much time on repetitive tasks: briefs, media plans, reporting, follow ups.", format: "5 day diagnostic, then rollout by team over 6 to 8 weeks" },
+  { id: "ctv", n: "02", title: "CTV & Partnerships", sub: "Offer and supply", desc: "Building or launching your CTV offer: premium supply sourcing, ad tech partnerships set up and activated, media plan recommendation tools, pricing and margin control. Expertise built by launching Mozoo's CTV offer, then 6 months within the supply team of a CTV decisioning platform.", deliverables: ["CTV supply and partner mapping", "Packaged CTV offer: formats, targeting, pricing", "CTV media plan recommendation tool", "Partnership activation and follow up"], ideal: "Agencies and trading desks launching CTV, ad tech companies entering the French market, publishers and platforms monetising their inventory.", format: "4 to 8 week project or part time engagement" },
+  { id: "ops", n: "03", title: "Fractional Head of Operations", sub: "Senior leadership", desc: "A media head of operations embedded in your teams, 2 to 3 days a week. Team organisation, client rituals, margin control and AI built into daily routines. Senior operations leadership without the cost of a full time hire.", deliverables: ["Ops team organisation and rituals", "Client follow up process (kick off, reviews, post mortem)", "Margin and KPI management", "AI built into routines"], ideal: "Agencies and ad tech companies without a head of operations, or going through growth or a pivot.", format: "Part time, 2 to 3 days a week, 3 to 6 months" },
+  { id: "audit", n: "04", title: "Media Audit & Strategy", sub: "Starting point", desc: "A full diagnostic of your media ecosystem: channel mix, performance, tools, organisation. Deliverable: an actionable strategic recommendation with a prioritised action plan.", deliverables: ["Current state audit (media mix, KPIs, tools)", "Industry benchmark", "Strategic recommendation", "Prioritised action plan"], ideal: "Advertisers and agencies who want a senior outside view before committing budgets or reorganising.", format: "Short project, 2 to 4 weeks" },
+  { id: "pme", n: "05", title: "Process Automation & Adaptation", sub: "Small and mid sized businesses", desc: "Automation of the tasks that eat up your time every week: CRM, customer database, stock tracking, lead management and follow ups. With lightweight tools, adapted to the way you work, that you keep control of without depending on a provider.", deliverables: ["Audit of repetitive tasks", "Structured CRM or database", "Follow up and reminder workflows", "Handover and documentation"], ideal: "Owners of small and mid sized businesses, and founders who want to structure their business from day one.", format: "Fixed price in 3 tiers, 2 to 6 weeks" },
+];
+
+const REALISATIONS_EN = [
+  { title: "CTV process automation", ctx: "Olyzon · 2026", result: "6 months", resultLabel: "PRESALES AND CAMPAIGN SETUP", desc: "Supply & Operations engagement for Olyzon, a CTV decisioning platform (US and Europe). Working within the teams and alongside the supply leadership, contributed to automating presales and campaign setup processes: media planning, tailored channel lists, decisioning environments, partnership compliance. Goal: smoother campaign launches." },
+  { title: "NOVO19 launch", ctx: "Olyn Group · 2025", result: "€1.45M", resultLabel: "PROJECTED BUDGET", desc: "Led the overall media strategy for the launch tender of NOVO19, a new national DTT channel in France. Media outlines, media mix, budget split by broadcaster and reach estimates by phase. A 4 phase strategy across 6 levers, 62M cumulative reach. Tender won." },
+  { title: "European Commission", ctx: "Mozoo · 2023·2025", result: "€3.05M", resultLabel: "BUDGET MANAGED", desc: "Built and supervised the media plan across the 27 EU countries. Channel mix, publisher selection, tech partnerships for viewability and brand safety, brand lift survey. Budget grew from €450K in 2023 to €1.4M in 2025 thanks to operational quality and client relationship." },
+  { title: "Guaranteed attention offer", ctx: "Mozoo · 2023·2025", result: "40%", resultLabel: "LOWER ATTENTIVE CPM", desc: "Co-built a pioneering offer with DoubleVerify. Optimisation on attention and media quality metrics (viewability, brand safety, ad fraud) delivering a significant drop in attentive CPM. Billing on authentic impressions only." },
+  { title: "CTV offer", ctx: "Mozoo · 2023·2025", result: "0→1", resultLabel: "OFFER BUILT", desc: "Launched a brand new CTV offer for Mozoo in a market still taking shape, representing 49% of video display in France. Built broadcaster partnerships (SVOD, IPTV, OTT), media plans and adapted the offer to digital video usage." },
+  { title: "Video offer launch", ctx: "Mozoo · 2022·2024", result: "+50%", resultLabel: "MEDIA REVENUE", desc: "Designed and rolled out a full video offer with premium publisher partnerships (StampTV, M6+, MyCanal), pricing structure and go to market. Became the agency's number one growth driver." },
+  { title: "Media plan automation", ctx: "Mozoo · 2024·2025", result: "AI", resultLabel: "BRIEF→PLAN", desc: "Designed an automated workflow in Trello with an LLM (ChatGPT) to turn a client brief into targeting recommendations, audience insights and a first media plan draft. Prompt writing, technical coordination, rollout to the teams. More personalisation and consistent quality at scale." },
+];
+
+const MILESTONES_EN = [
+  { year: "2026", role: "Supply & Operations Consultant", co: "Olyzon · Freelance engagement", desc: "CTV decisioning platform. Within the supply team, contributed to automating presales and CTV campaign setup processes.", current: true },
+  { year: "2025", role: "Founder", co: "Cadence Conseil", desc: "Launched Cadence Conseil. Supporting agencies, media sales houses and ad tech companies on AI applied to operations, CTV and media strategy.", current: true },
+  { year: "2024", role: "Head of Media Planning & Strategy", co: "Olyn Group · Mozoo", desc: "€5M+ budget, 250+ campaigns/year, team of 8." },
+  { year: "2023", role: "Head of Operations", co: "Mozoo", desc: "Ad tech partnerships, video offer launch." },
+  { year: "2019", role: "CSM Project Director", co: "Mozoo", desc: "+10% annual revenue, NRR >110%." },
+  { year: "2017", role: "Key Account Manager", co: "Mozoo", desc: "Agency and advertiser client portfolios." },
+];
+
+const CLIENTS_EN = { "Big 6": ["Havas","Publicis","GroupM WPP","Dentsu","Omnicom","IPG"], "Independent agencies": ["Artefact","Space","Mazarine Digitale"], "Advertisers": ["Deezer","Chanel","Cdiscount","European Commission","ALL Accor"], "Ad tech": ["Olyzon"] };
+const PARTNERSHIPS_EN = { "AdTech & AI Platform": ["XPLN","DoubleVerify","Greenbids","Celtra","Supplyfinder","Adform","Hawk","Adsquare","Olyzon"], "Data": ["LiveRamp","Implicit","Zeotap","Sirdata","First ID"], "Supply": ["Condé Nast","CMI","Prisma Media","Régie Le Figaro","StampTV","366"], "CSR": ["Scope3","AdForGood"] };
+
+// Textes de l'interface, français puis anglais
+const UI = {
+  fr: {
+    heroTag: "Consultant indépendant · Média, CTV & IA · Bordeaux et Paris",
+    h1a: "OPÉRATIONS", h1b: "MÉDIA", h1c: "CTV & IA",
+    marquee: ["IA & Opérations","Supply CTV","Partenariats ad tech","Adoption des équipes","Stratégie média","Direction des opérations","Cadence Conseil","Bordeaux · Paris","10 ans d'expérience","France · US"],
+    heroText: "J'aide les agences, régies et acteurs ad tech à faire tourner leurs opérations plus vite : l'IA intégrée dans les process et adoptée par les équipes, une offre CTV qui tient la route. 10 ans en agence digitale, +5M€ de budget média piloté par an, et en 2026, 6 mois au sein des équipes supply d'une plateforme de decisioning CTV.",
+    ctaTalk: "Discutons →", ctaOffers: "Offres",
+    stats: ["Années","Budget / an","Campagnes / an","NRR"],
+    founder: "Fondateur",
+    aboutTag: "À propos", aboutH2a: "CONSULTANT", aboutH2b: "OPS, CTV & IA",
+    aboutLead: "Ex directeur des opérations et de la stratégie média, j'interviens là où se joue la marge : les process, les outils et les équipes qui exécutent.",
+    aboutP1: "D'account manager à directeur de la stratégie média et des opérations, j'ai construit mon expertise autour de la relation client, de la connaissance accrue de l'écosystème média, du pilotage de budget média et de la structuration d'équipe.",
+    aboutP2: "En 2026, au sein des équipes supply d'une plateforme de decisioning CTV, j'ai contribué à automatiser les process d'avant vente et de lancement des campagnes. Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences sur l'IA appliquée aux opérations, la CTV et les partenariats.",
+    skills: ["IA & process","Adoption des outils","Supply CTV","Partenariats ad tech","Développement d'offre","Stratégie média","Direction des opérations","Relation client CSM","Management d'équipe","Gouvernance & board"],
+    offersTag: "Services", offersH2: "OFFRES",
+    offersIntro: "5 offres modulables. Chaque mission commence par un échange de cadrage sans engagement.",
+    close: "FERMER ↑", open: "VOIR →", forWho: "Pour qui : ", format: "Format : ",
+    realTag: "Portfolio", realH2: "RÉALISATIONS",
+    testiTag: "Ils en parlent", testiH2: "TÉMOIGNAGES",
+    ecoTag: "Écosystème", ecoH2a: "CLIENTS &", ecoH2b: "PARTENARIATS", ecoClients: "Clients accompagnés", ecoPartners: "Partenariats développés",
+    careerTag: "Expérience", careerH2: "PARCOURS",
+    contactH2a: "TRAVAILLONS", contactH2b: "ENSEMBLE.",
+    contactText: "Premier appel de cadrage sans engagement. Je reviens sous 24h.",
+  },
+  en: {
+    heroTag: "Independent consultant · Media, CTV & AI · Bordeaux and Paris",
+    h1a: "MEDIA", h1b: "OPERATIONS", h1c: "CTV & AI",
+    marquee: ["AI & Operations","CTV supply","Ad tech partnerships","Team adoption","Media strategy","Operations leadership","Cadence Conseil","Bordeaux · Paris","10 years of experience","France · US"],
+    heroText: "I help agencies, media sales houses and ad tech companies run their operations faster: AI built into processes and adopted by teams, and a CTV offer that holds up. 10 years in digital agencies, €5M+ in media budget managed per year, and in 2026, 6 months within the supply team of a CTV decisioning platform.",
+    ctaTalk: "Let's talk →", ctaOffers: "Services",
+    stats: ["Years","Budget / year","Campaigns / year","NRR"],
+    founder: "Founder",
+    aboutTag: "About", aboutH2a: "CONSULTANT", aboutH2b: "OPS, CTV & AI",
+    aboutLead: "Former head of operations and media strategy, I work where margin is made: the processes, the tools and the teams who execute.",
+    aboutP1: "From account manager to head of media strategy and operations, I built my expertise on client relationships, deep knowledge of the media ecosystem, media budget management and team building.",
+    aboutP2: "In 2026, within the supply team of a CTV decisioning platform, I helped automate presales and campaign setup processes. Between Bordeaux and Paris, I support ad tech companies, media sales houses and agencies on AI applied to operations, CTV and partnerships.",
+    skills: ["AI & processes","Tool adoption","CTV supply","Ad tech partnerships","Offer development","Media strategy","Operations leadership","Client success (CSM)","Team management","Governance & board"],
+    offersTag: "Services", offersH2: "SERVICES",
+    offersIntro: "5 modular services. Every engagement starts with a free, no commitment scoping call.",
+    close: "CLOSE ↑", open: "VIEW →", forWho: "Who it's for: ", format: "Format: ",
+    realTag: "Portfolio", realH2: "CASE STUDIES",
+    testiTag: "What clients say", testiH2: "TESTIMONIALS",
+    ecoTag: "Ecosystem", ecoH2a: "CLIENTS &", ecoH2b: "PARTNERS", ecoClients: "Clients", ecoPartners: "Partnerships built",
+    careerTag: "Experience", careerH2: "CAREER",
+    contactH2a: "LET'S WORK", contactH2b: "TOGETHER.",
+    contactText: "Free scoping call, no commitment. I reply within 24 hours.",
+  },
+};
 
 function useScrollSpy(ids) {
   const [active, setActive] = useState(ids[0]);
@@ -114,6 +206,28 @@ export default function NPConsultingV6() {
   const [expPkg, setExpPkg] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [lang, setLang] = useState("fr");
+
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("lang");
+    const saved = window.localStorage.getItem("cadence-lang");
+    const initial = q === "en" || q === "fr" ? q : saved === "en" || saved === "fr" ? saved : (navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en";
+    setLang(initial);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    window.localStorage.setItem("cadence-lang", lang);
+  }, [lang]);
+
+  const en = lang === "en";
+  const t = UI[lang];
+  const navLabels = en ? NAV_LABELS_EN : NAV_LABELS;
+  const packages = en ? PACKAGES_EN : PACKAGES;
+  const realisations = en ? REALISATIONS_EN : REALISATIONS;
+  const milestones = en ? MILESTONES_EN : MILESTONES;
+  const clients = en ? CLIENTS_EN : CLIENTS;
+  const partnerships = en ? PARTNERSHIPS_EN : PARTNERSHIPS;
 
   useEffect(() => {
     const fn = () => setScrolled(window.scrollY > 40);
@@ -144,6 +258,9 @@ export default function NPConsultingV6() {
           line-height:1;
         }
         .nl { display:flex; gap:28px; align-items:center; }
+        .lang-sw { display:flex; align-items:center; gap:6px; font-family:'Barlow Condensed',sans-serif; font-size:12px; font-weight:700; letter-spacing:2px; color:rgba(17,17,17,0.3); }
+        .lang-sw button { border:none; background:none; cursor:pointer; padding:4px 2px; font:inherit; letter-spacing:inherit; color:rgba(17,17,17,0.35); transition:color 0.2s; }
+        .lang-sw button:hover, .lang-sw button.on { color:#3D6B5E; }
         .nlink {
           font-family:'Barlow Condensed',sans-serif; font-size:12px; font-weight:700;
           letter-spacing:2.5px; text-transform:uppercase; color:rgba(17,17,17,0.45);
@@ -269,14 +386,21 @@ export default function NPConsultingV6() {
           <div className="logo" onClick={() => go("accueil")}>CADENCE</div>
           <div className="nl">
             {SECTIONS.map(s => (
-              <button key={s} className={`nlink ${active === s ? "act" : ""}`} onClick={() => go(s)}>{NAV_LABELS[s]}</button>
+              <button key={s} className={`nlink ${active === s ? "act" : ""}`} onClick={() => go(s)}>{navLabels[s]}</button>
             ))}
           </div>
-          <button className="hbg" onClick={() => setMenuOpen(!menuOpen)}><span /><span /><span /></button>
+          <div style={{ display:"flex", alignItems:"center", gap:20 }}>
+            <div className="lang-sw">
+              <button className={!en ? "on" : ""} onClick={() => setLang("fr")} aria-label="Version française">FR</button>
+              <span>/</span>
+              <button className={en ? "on" : ""} onClick={() => setLang("en")} aria-label="English version">EN</button>
+            </div>
+            <button className="hbg" onClick={() => setMenuOpen(!menuOpen)}><span /><span /><span /></button>
+          </div>
         </div>
         <div className={`mm ${menuOpen ? "open" : ""}`}>
           {SECTIONS.map(s => (
-            <button key={s} className="nlink" onClick={() => go(s)} style={{ fontSize:20, textAlign:"left" }}>{NAV_LABELS[s]}</button>
+            <button key={s} className="nlink" onClick={() => go(s)} style={{ fontSize:20, textAlign:"left" }}>{navLabels[s]}</button>
           ))}
         </div>
       </nav>
@@ -285,13 +409,13 @@ export default function NPConsultingV6() {
       <section id="accueil" style={{ minHeight:"100vh", display:"flex", flexDirection:"column", justifyContent:"flex-end", paddingBottom:0, paddingTop:80 }}>
         <div className="w" style={{ paddingBottom:48 }}>
           <Reveal>
-            <div className="tag">Consultant indépendant · Bordeaux</div>
+            <div className="tag">{t.heroTag}</div>
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="hero-h1" style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(80px,14vw,176px)", fontWeight:900, lineHeight:0.88, letterSpacing:"-3px", marginBottom:0, textTransform:"uppercase", color:"#111", maxWidth:1200 }}>
-              STRATÉGIE<br />
-              <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>MÉDIA</span><br />
-              & OPÉRATIONS
+              {t.h1a}<br />
+              <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>{t.h1b}</span><br />
+              {t.h1c}
             </h1>
           </Reveal>
         </div>
@@ -300,7 +424,7 @@ export default function NPConsultingV6() {
         <Reveal delay={0.15}>
           <div className="marquee-wrap">
             <div className="marquee-track">
-              {Array(2).fill(["Stratégie média","Performance","Relation client","Pilotage multicanaux","Supply CTV","Process & IA","Cadence Conseil","Bordeaux · Paris","10 ans d'expérience","Display · Vidéo · CTV · DOOH"]).flat().map((item, i) => (
+              {Array(2).fill(t.marquee).flat().map((item, i) => (
                 <span key={i} className="marquee-item">{item} <span className="marquee-dot">·</span></span>
               ))}
             </div>
@@ -311,11 +435,11 @@ export default function NPConsultingV6() {
           <Reveal delay={0.2}>
             <div style={{ display:"flex", gap:64, alignItems:"flex-start", flexWrap:"wrap" }}>
               <p className="body-text" style={{ maxWidth:440 }}>
-                10 ans en agence digitale parisienne, à piloter des stratégies média multicanaux et des équipes opérationnelles. +5M€ de budget média géré par an, +250 campagnes coordonnées, des clients qui restent et une croissance qui se mesure.
+                {t.heroText}
               </p>
               <div style={{ display:"flex", gap:12, flexWrap:"wrap", paddingTop:2 }}>
-                <button className="btn" onClick={() => go("contact")}>Discutons →</button>
-                <button className="btn-ghost" onClick={() => go("offres")}>Offres</button>
+                <button className="btn" onClick={() => go("contact")}>{t.ctaTalk}</button>
+                <button className="btn-ghost" onClick={() => go("offres")}>{t.ctaOffers}</button>
               </div>
             </div>
           </Reveal>
@@ -323,10 +447,10 @@ export default function NPConsultingV6() {
           <Reveal delay={0.3}>
             <div className="stats-r" style={{ display:"grid", gridTemplateColumns:"repeat(4,1fr)", gap:0, marginTop:80, paddingTop:40, borderTop:"2px solid #111" }}>
               {[
-                { v:"10+", l:"Années" },
-                { v:"5M€+", l:"Budget / an" },
-                { v:"250+", l:"Campagnes / an" },
-                { v:">110%", l:"NRR" },
+                { v:"10+", l:t.stats[0] },
+                { v:"5M€+", l:t.stats[1] },
+                { v:"250+", l:t.stats[2] },
+                { v:">110%", l:t.stats[3] },
               ].map((s, i) => (
                 <div key={i} style={{ padding:"0 0 0 40px", borderLeft: i === 0 ? "none" : "1px solid rgba(17,17,17,0.1)" }}>
                   <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(40px,5vw,64px)", fontWeight:900, lineHeight:1, color:"#111", letterSpacing:"-1px" }}>{s.v}</div>
@@ -352,7 +476,7 @@ export default function NPConsultingV6() {
                   />
                   {/* Overlay with name */}
                   <div style={{ position:"absolute", bottom:0, left:0, right:0, padding:"24px", background:"linear-gradient(to top, rgba(17,17,17,0.95), transparent)" }}>
-                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:11, letterSpacing:4, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginBottom:4 }}>Fondateur</div>
+                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:11, letterSpacing:4, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginBottom:4 }}>{t.founder}</div>
                     <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:28, fontWeight:800, letterSpacing:1, textTransform:"uppercase", color:"#EEECE8" }}>Nicolas Pluvert</div>
                   </div>
                 </div>
@@ -365,22 +489,22 @@ export default function NPConsultingV6() {
             </Reveal>
             <Reveal delay={0.12}>
               <div>
-                <div className="tag">À propos</div>
+                <div className="tag">{t.aboutTag}</div>
                 <h2 style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(48px,6vw,80px)", fontWeight:900, lineHeight:0.9, letterSpacing:"-1px", textTransform:"uppercase", color:"#EEECE8", marginBottom:32 }}>
-                  CONSULTANT<br />
-                  <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>MÉDIA & OPS</span>
+                  {t.aboutH2a}<br />
+                  <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>{t.aboutH2b}</span>
                 </h2>
                 <p style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:22, fontWeight:400, fontStyle:"italic", lineHeight:1.4, color:"rgba(238,236,232,0.6)", marginBottom:28, maxWidth:500 }}>
-                  Ex directeur de la stratégie média, j'interviens sur l'ensemble du dispositif : de la recommandation au pilotage, jusqu'à l'organisation des équipes qui l'exécutent.
+                  {t.aboutLead}
                 </p>
                 <p className="body-text" style={{ color:"rgba(238,236,232,0.5)", marginBottom:20 }}>
-                  D'account manager à directeur de la stratégie média et des opérations, j'ai construit mon expertise autour de la relation client, de la connaissance accrue de l'écosystème média, du pilotage de budget média et de la structuration d'équipe.
+                  {t.aboutP1}
                 </p>
                 <p className="body-text" style={{ color:"rgba(238,236,232,0.5)", marginBottom:40 }}>
-                  Entre Bordeaux et Paris, j'accompagne acteurs ad tech, régies et agences, avec un objectif commun : gagner en efficacité sur les dispositifs média, les opérations et la relation client.
+                  {t.aboutP2}
                 </p>
                 <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
-                  {["Stratégie média","Pilotage multicanaux","Relation client CSM","Performance reporting","Développement d'offre","Partenariats ad tech","Supply CTV","Automatisation IA","Management d'équipe","Recrutement","Gouvernance & board"].map((c, i) => (
+                  {t.skills.map((c, i) => (
                     <span key={i} className="pill" style={{ borderColor:"rgba(238,236,232,0.15)", color:"rgba(238,236,232,0.4)" }}>{c}</span>
                   ))}
                 </div>
@@ -396,16 +520,16 @@ export default function NPConsultingV6() {
           <Reveal>
             <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-end", flexWrap:"wrap", gap:24, marginBottom:48 }}>
               <div>
-                <div className="tag">Services</div>
-                <h2 className="h2">OFFRES</h2>
+                <div className="tag">{t.offersTag}</div>
+                <h2 className="h2">{t.offersH2}</h2>
               </div>
               <p className="body-text" style={{ maxWidth:360, textAlign:"right" }}>
-                5 offres modulables. Chaque mission commence par un échange de cadrage sans engagement.
+                {t.offersIntro}
               </p>
             </div>
           </Reveal>
           <div>
-            {PACKAGES.map((pkg, i) => {
+            {packages.map((pkg, i) => {
               const isOpen = expPkg === pkg.id;
               return (
                 <Reveal key={pkg.id} delay={i * 0.04}>
@@ -419,7 +543,7 @@ export default function NPConsultingV6() {
                             <h3 style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(28px,4vw,40px)", fontWeight:800, textTransform:"uppercase", letterSpacing:"-0.5px", lineHeight:1 }}>{pkg.title}</h3>
                           </div>
                           <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, letterSpacing:3, fontWeight:700, color: isOpen ? "#3D6B5E" : "rgba(17,17,17,0.3)", transition:"color 0.3s", paddingTop:8, textTransform:"uppercase" }}>
-                            {isOpen ? "FERMER ↑" : "VOIR →"}
+                            {isOpen ? t.close : t.open}
                           </div>
                         </div>
                         <div style={{ maxHeight: isOpen ? 800 : 0, overflow:"hidden", transition:"max-height 0.5s cubic-bezier(0.16,1,0.3,1), opacity 0.4s", opacity: isOpen ? 1 : 0 }}>
@@ -433,10 +557,10 @@ export default function NPConsultingV6() {
                             ))}
                           </div>
                           <div style={{ fontFamily:"'Barlow',sans-serif", fontSize:13, color:"rgba(17,17,17,0.45)", fontStyle:"italic", paddingTop:16, borderTop:"1px solid rgba(17,17,17,0.08)" }}>
-                            Pour qui : {pkg.ideal}
+                            {t.forWho}{pkg.ideal}
                           </div>
                           <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, fontWeight:700, letterSpacing:2, textTransform:"uppercase", color:"#3D6B5E", paddingTop:10 }}>
-                            Format : {pkg.format}
+                            {t.format}{pkg.format}
                           </div>
                         </div>
                       </div>
@@ -453,12 +577,12 @@ export default function NPConsultingV6() {
       <section id="realisations" style={{ padding:"120px 0", background:"#111", color:"#EEECE8" }}>
         <div className="w">
           <Reveal>
-            <div className="tag">Portfolio</div>
-            <h2 className="h2" style={{ color:"#EEECE8" }}>RÉALISATIONS</h2>
+            <div className="tag">{t.realTag}</div>
+            <h2 className="h2" style={{ color:"#EEECE8" }}>{t.realH2}</h2>
           </Reveal>
           <div className="real-grid" style={{ display:"grid", gridTemplateColumns:"repeat(2,1fr)", gap:1, background:"rgba(238,236,232,0.08)", marginTop:48, alignItems:"stretch" }}>
-            {REALISATIONS.map((r, i) => (
-              <Reveal key={i} delay={i * 0.08} className={REALISATIONS.length % 2 && i === REALISATIONS.length - 1 ? "real-span" : ""}>
+            {realisations.map((r, i) => (
+              <Reveal key={i} delay={i * 0.08} className={realisations.length % 2 && i === realisations.length - 1 ? "real-span" : ""}>
                 <div className="real-card" style={{ background:"#111", borderColor:"rgba(238,236,232,0.1)" }}>
                   <div className="real-ctx" style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:11, letterSpacing:3, textTransform:"uppercase", color:"rgba(238,236,232,0.3)", marginBottom:24, transition:"color 0.3s" }}>{r.ctx}</div>
                   <div className="real-num" style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:"clamp(64px,8vw,96px)", fontWeight:900, color:"#3D6B5E", lineHeight:0.85, letterSpacing:"-2px", marginBottom:4, transition:"color 0.3s" }}>{r.result}</div>
@@ -472,18 +596,43 @@ export default function NPConsultingV6() {
         </div>
       </section>
 
+      {/* TÉMOIGNAGES */}
+      {TESTIMONIALS.length > 0 && (
+      <section id="temoignages" style={{ padding:"120px 0" }}>
+        <div className="w">
+          <Reveal>
+            <div className="tag">{t.testiTag}</div>
+            <h2 className="h2">{t.testiH2}</h2>
+          </Reveal>
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))", gap:24, marginTop:48 }}>
+            {TESTIMONIALS.map((q, i) => (
+              <Reveal key={i} delay={i * 0.08}>
+                <div style={{ border:"2px solid #111", padding:40, background:"#fff", height:"100%", display:"flex", flexDirection:"column", justifyContent:"space-between", gap:32 }}>
+                  <p style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:22, fontStyle:"italic", lineHeight:1.4, color:"#131411" }}>« {en && q.quoteEn ? q.quoteEn : q.quote} »</p>
+                  <div>
+                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:16, fontWeight:800, textTransform:"uppercase", letterSpacing:1, color:"#111" }}>{q.name}</div>
+                    <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, letterSpacing:3, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginTop:4 }}>{en && q.roleEn ? q.roleEn : q.role} · {q.company}</div>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      )}
+
       {/* ÉCOSYSTÈME */}
       <section id="ecosysteme" style={{ padding:"120px 0" }}>
         <div className="w">
           <Reveal>
-            <div className="tag">Écosystème</div>
-            <h2 className="h2">CLIENTS &<br />PARTENARIATS</h2>
+            <div className="tag">{t.ecoTag}</div>
+            <h2 className="h2">{t.ecoH2a}<br />{t.ecoH2b}</h2>
           </Reveal>
           <div className="eco-grid" style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:80, marginTop:48 }}>
             <Reveal>
               <div>
-                <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, fontWeight:800, letterSpacing:4, textTransform:"uppercase", borderBottom:"2px solid #111", paddingBottom:12, marginBottom:32 }}>Clients accompagnés</div>
-                {Object.entries(CLIENTS).map(([cat, items]) => (
+                <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, fontWeight:800, letterSpacing:4, textTransform:"uppercase", borderBottom:"2px solid #111", paddingBottom:12, marginBottom:32 }}>{t.ecoClients}</div>
+                {Object.entries(clients).map(([cat, items]) => (
                   <div key={cat} style={{ marginBottom:28 }}>
                     <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:10, letterSpacing:3, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginBottom:10 }}>{cat}</div>
                     <div style={{ display:"flex", flexWrap:"wrap", gap:6 }}>
@@ -495,8 +644,8 @@ export default function NPConsultingV6() {
             </Reveal>
             <Reveal delay={0.1}>
               <div>
-                <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, fontWeight:800, letterSpacing:4, textTransform:"uppercase", borderBottom:"2px solid #111", paddingBottom:12, marginBottom:32 }}>Partenariats développés</div>
-                {Object.entries(PARTNERSHIPS).map(([cat, items]) => (
+                <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, fontWeight:800, letterSpacing:4, textTransform:"uppercase", borderBottom:"2px solid #111", paddingBottom:12, marginBottom:32 }}>{t.ecoPartners}</div>
+                {Object.entries(partnerships).map(([cat, items]) => (
                   <div key={cat} style={{ marginBottom:28 }}>
                     <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:10, letterSpacing:3, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginBottom:10 }}>{cat}</div>
                     <div style={{ display:"flex", flexWrap:"wrap", gap:6 }}>
@@ -514,11 +663,11 @@ export default function NPConsultingV6() {
       <section id="parcours" style={{ padding:"120px 0", background:"#111", color:"#EEECE8" }}>
         <div className="w">
           <Reveal>
-            <div className="tag">Expérience</div>
-            <h2 className="h2" style={{ color:"#EEECE8" }}>PARCOURS</h2>
+            <div className="tag">{t.careerTag}</div>
+            <h2 className="h2" style={{ color:"#EEECE8" }}>{t.careerH2}</h2>
           </Reveal>
           <div style={{ maxWidth:800, marginTop:48 }}>
-            {MILESTONES.map((m, i) => (
+            {milestones.map((m, i) => (
               <Reveal key={i} delay={i * 0.06}>
                 <div className="tl-row" style={{ borderColor:"rgba(238,236,232,0.08)" }}>
                   <div style={{ minWidth:72 }}>
@@ -542,11 +691,11 @@ export default function NPConsultingV6() {
           <Reveal>
             <div className="tag">Contact</div>
             <h2 className="h2" style={{ fontSize:"clamp(64px,10vw,140px)" }}>
-              TRAVAILLONS<br />
-              <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>ENSEMBLE.</span>
+              {t.contactH2a}<br />
+              <span style={{ color:"#3D6B5E", fontStyle:"italic" }}>{t.contactH2b}</span>
             </h2>
             <p className="body-text" style={{ maxWidth:440, marginBottom:48 }}>
-              Premier appel de cadrage sans engagement. Je reviens sous 24h.
+              {t.contactText}
             </p>
           </Reveal>
           <Reveal delay={0.1}>
