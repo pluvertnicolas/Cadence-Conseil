@@ -1,5 +1,5 @@
-import NPConsultingV6 from '../../components/np-consulting-v6'
+import CadenceNewDesign from '../../components/cadence-newdesign'
 
 export default function Home() {
-  return <NPConsultingV6 />
+  return <CadenceNewDesign />
 }
