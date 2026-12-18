@@ -612,8 +612,8 @@ export default function NPConsultingV6() {
           <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))", gap:24, marginTop:48 }}>
             {TESTIMONIALS.map((q, i) => (
               <Reveal key={i} delay={i * 0.08}>
-                <div style={{ border:"2px solid #111", padding:40, background:"#fff", height:"100%", display:"flex", flexDirection:"column", justifyContent:"space-between", gap:32 }}>
-                  <p style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:22, fontStyle:"italic", lineHeight:1.4, color:"#131411", whiteSpace:"pre-line", maxWidth:900 }}>« {en && q.quoteEn ? q.quoteEn : q.quote} »</p>
+                <div style={{ borderLeft:"2px solid #3D6B5E", padding:"4px 0 4px 32px", maxWidth:820, display:"flex", flexDirection:"column", gap:24 }}>
+                  <p style={{ fontFamily:"'Barlow',sans-serif", fontSize:16, fontStyle:"italic", lineHeight:1.75, color:"rgba(17,17,17,0.7)", whiteSpace:"pre-line" }}>« {en && q.quoteEn ? q.quoteEn : q.quote} »</p>
                   <div>
                     <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:16, fontWeight:800, textTransform:"uppercase", letterSpacing:1, color:"#111" }}>{q.name}</div>
                     <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontSize:12, letterSpacing:3, textTransform:"uppercase", color:"#3D6B5E", fontWeight:700, marginTop:4 }}>{en && q.roleEn ? q.roleEn : q.role} · {q.company}</div>
