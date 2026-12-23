@@ -83,7 +83,12 @@ const TESTIMONIALS = [
   {
     quote: "Cadence / Nicolas nous a accompagnés avec une approche très pragmatique. Plutôt que de partir de la technologie ou de grandes théories sur l'IA, il est parti de notre réalité opérationnelle : comprendre nos équipes AdOps et Sales, identifier les tâches répétitives pour éliminer les points de friction.\n\nLe résultat : des process plus fluides, des équipes mieux outillées et davantage de temps consacré à ce qui crée réellement de la valeur pour nos clients.\n\nC'est exactement ce que nous attendions de ce type d'accompagnement : quelqu'un qui comprend les enjeux du business avant de parler de technologie et qui transforme l'IA en un véritable levier de croissance.",
     quoteEn: "Cadence / Nicolas supported us with a very pragmatic approach. Rather than starting from technology or big theories about AI, he started from our operational reality: understanding our AdOps and Sales teams, and identifying repetitive tasks to remove friction points.\n\nThe result: smoother processes, better equipped teams and more time spent on what truly creates value for our clients.\n\nThis is exactly what we expected from this kind of engagement: someone who understands the business stakes before talking technology, and who turns AI into a real growth lever.",
-    name: "Martin Danet", role: "Co-fondateur", roleEn: "Co-founder", company: "Olyzon",
+    name: "Martin Danet", role: "Cofondateur", roleEn: "Co-founder", company: "Olyzon",
+  },
+  {
+    quote: "J'ai travaillé avec Nicolas chez Mozoo, que j'ai cofondé, et je l'ai retrouvé avec plaisir chez Olyzon en 2026 pour faire entrer l'IA dans nos opérations.\n\nIl connaît le métier de l'intérieur, et il a construit un outil que nos équipes utilisent aujourd'hui.\n\nSi vous cherchez quelqu'un pour agentifier vos process média, Nicolas est top. Je le recommande sans hésiter.",
+    quoteEn: "I worked with Nicolas at Mozoo, which I co-founded, and was glad to team up with him again at Olyzon in 2026 to bring AI into our operations.\n\nHe knows the business from the inside, and he built a tool our teams use today.\n\nIf you are looking for someone to bring AI agents into your media processes, Nicolas is great. I recommend him without hesitation.",
+    name: "Jules Minvielle", role: "Cofondateur et CEO", roleEn: "Co-founder and CEO", company: "Olyzon",
   },
 ];
 
@@ -609,7 +614,7 @@ export default function NPConsultingV6() {
             <div className="tag">{t.testiTag}</div>
             <h2 className="h2">{t.testiH2}</h2>
           </Reveal>
-          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))", gap:24, marginTop:48 }}>
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))", gap:56, marginTop:48 }}>
             {TESTIMONIALS.map((q, i) => (
               <Reveal key={i} delay={i * 0.08}>
                 <div style={{ borderLeft:"2px solid #3D6B5E", padding:"4px 0 4px 32px", maxWidth:820, display:"flex", flexDirection:"column", gap:24 }}>
